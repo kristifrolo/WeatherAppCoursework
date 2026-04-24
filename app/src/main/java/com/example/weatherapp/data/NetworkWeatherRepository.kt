@@ -1,9 +1,9 @@
 package com.example.weatherapp.data
 
-import com.example.weatherapp.WeatherResponse
+import com.example.weatherapp.BuildConfig
 import com.example.weatherapp.network.CityService
 import com.example.weatherapp.network.WeatherService
-import com.example.weatherapp.BuildConfig
+import com.example.weatherapp.network.model.WeatherResponse
 
 class NetworkWeatherRepository(
     private val cityService: CityService,

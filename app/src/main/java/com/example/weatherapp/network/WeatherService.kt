@@ -1,6 +1,6 @@
 package com.example.weatherapp.network
 
-import com.example.weatherapp.WeatherResponse
+import com.example.weatherapp.network.model.WeatherResponse
 import retrofit2.http.GET
 import retrofit2.http.Query
 
