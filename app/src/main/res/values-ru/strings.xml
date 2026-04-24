@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Погода</string>
+    <string name="weather_forecast">Прогноз погоды</string>
+    <string name="find_weather">Найти погоду</string>
+    <string name="enter_city_name">Введите название города</string>
+    <string name="city_name">Название города</string>
+    <string name="example_city">Например: Moscow</string>
+    <string name="search">Поиск</string>
+    <string name="searching">Поиск...</string>
+    <string name="back">Назад</string>
+    <string name="refresh">Обновить</string>
+    <string name="loading_weather">Загрузка погоды...</string>
+    <string name="retry">Повторить</string>
+    <string name="city_not_found">Город не найден</string>
+    <string name="enter_city_error">Введите название города</string>
+    <string name="load_error">Не удалось загрузить данные</string>
+    <string name="error_prefix">Ошибка:</string>
+    <string name="hourly_forecast">Почасовой прогноз</string>
+    <string name="daily_forecast">Прогноз на 16 дней</string>
+    <string name="temperature_unit">°C</string>
+    <string name="wind_speed">Ветер</string>
+    <string name="wind_unit">км/ч</string>
+    <string name="humidity">Влажность</string>
+    <string name="updated">Обновлено:</string>
+    <string name="example_cities">Примеры городов:</string>
+    <string name="example_cities_list">Moscow, London, Paris, New York, Tokyo, Berlin</string>
+    <string name="saved_cities">Сохраненные города</string>
+    <string name="remove">Удалить</string>
+</resources>

@@ -1,9 +1,5 @@
-package com.example.weatherapp
+package com.example.weatherapp.network.model
 
-import com.example.weatherapp.network.model.Current
-import com.example.weatherapp.network.model.CurrentUnits
-import com.example.weatherapp.network.model.Hourly
-import com.example.weatherapp.network.model.HourlyUnits
 import com.google.gson.annotations.SerializedName
 
 
